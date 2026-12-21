@@ -1,0 +1,66 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "speaker": "af_bella",
+  "language": "en-us",
+  "shots": [
+    {
+      "id": "paradox",
+      "say": "That wheel's spinning backwards, right? Look again.",
+      "lead": 0.14,
+      "tail": 0.23,
+      "caption": "That wheel’s spinning backwards, right?\nLook again."
+    },
+    {
+      "id": "spacing",
+      "say": "All eight spokes look exactly alike.",
+      "lead": 0.04,
+      "tail": 0.1
+    },
+    {
+      "id": "spacing2",
+      "say": "And they're forty-five degrees apart.",
+      "lead": 0.04,
+      "tail": 0.29,
+      "speed": 0.96,
+      "caption": "And they’re 45 degrees apart."
+    },
+    {
+      "id": "track",
+      "say": "Keep your eye on that red dot.",
+      "lead": 0.05,
+      "tail": 0.36
+    },
+    {
+      "id": "turn",
+      "say": "By the next frame, it's moved forty degrees clockwise.",
+      "lead": 0.04,
+      "tail": 0.32,
+      "speed": 0.96,
+      "caption": "By the next frame, it’s moved\n40 degrees clockwise."
+    },
+    {
+      "id": "erase",
+      "say": "But take the dot away...",
+      "lead": 0.04,
+      "tail": 0.11
+    },
+    {
+      "id": "match",
+      "say": "and a different spoke is just five degrees to the left.",
+      "lead": 0.04,
+      "tail": 0.28,
+      "speed": 0.95,
+      "caption": "and a different spoke is just\n5 degrees to the left."
+    },
+    {
+      "id": "replay",
+      "say": "The wheel never changed direction. Your eyes just switched spokes.",
+      "lead": 0.05,
+      "tail": 0.82,
+      "caption": "The wheel never changed direction.\nYour eyes just switched spokes.",
+      "speed": 0.97
+    }
+  ]
+}
